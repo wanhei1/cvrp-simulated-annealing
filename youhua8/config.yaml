@@ -1,0 +1,11 @@
+T_initial: 1000
+T_end: 0.1
+alpha: 0.9
+max_iter: 50
+restart_threshold: 20
+
+# Image saving settings
+save_plots: true
+
+# Experiment mode settings
+experiment_mode: false

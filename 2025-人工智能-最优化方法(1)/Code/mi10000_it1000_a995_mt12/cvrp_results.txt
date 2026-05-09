@@ -1,0 +1,62 @@
+===== Instance 0 =====
+Vehicle 1 Route: [0, 2, 0] Distance: 42.05
+Vehicle 2 Route: [0, 5, 9, 3, 0] Distance: 93.26
+Vehicle 3 Route: [0, 13, 8, 0] Distance: 71.62
+Vehicle 4 Route: [0, 15, 12, 10, 0] Distance: 67.02
+Vehicle 5 Route: [0, 1, 0] Distance: 27.78
+Vehicle 6 Route: [0, 6, 0] Distance: 24.08
+Vehicle 7 Route: [0, 4, 11, 0] Distance: 57.39
+Vehicle 8 Route: [0, 16, 14, 7, 0] Distance: 151.23
+Total Distance: 534.44
+
+===== Instance 1 =====
+Vehicle 1 Route: [0, 30, 16, 12, 0] Distance: 64.66
+Vehicle 2 Route: [0, 26, 7, 2, 3, 23, 6, 14, 0] Distance: 178.48
+Vehicle 3 Route: [0, 24, 18, 8, 11, 4, 28, 32, 9, 22, 0] Distance: 279.21
+Vehicle 4 Route: [0, 27, 29, 15, 10, 25, 5, 20, 0] Distance: 195.05
+Vehicle 5 Route: [0, 13, 19, 17, 31, 21, 1, 0] Distance: 158.66
+Total Distance: 876.05
+
+===== Instance 2 =====
+Vehicle 1 Route: [0, 25, 52, 13, 53, 21, 34, 14, 39, 0] Distance: 181.26
+Vehicle 2 Route: [0, 7, 16, 15, 19, 32, 42, 2, 37, 22, 1, 0] Distance: 223.92
+Vehicle 3 Route: [0, 51, 8, 35, 38, 27, 0] Distance: 91.42
+Vehicle 4 Route: [0, 9, 17, 41, 11, 24, 47, 0] Distance: 122.82
+Vehicle 5 Route: [0, 46, 44, 49, 29, 10, 26, 40, 18, 31, 0] Distance: 161.02
+Vehicle 6 Route: [0, 4, 28, 12, 45, 48, 23, 43, 50, 36, 30, 0] Distance: 198.12
+Vehicle 7 Route: [0, 6, 20, 33, 3, 5, 0] Distance: 136.74
+Total Distance: 1115.31
+
+===== Instance 3 =====
+Vehicle 1 Route: [0, 24, 6, 34, 37, 8, 2, 11, 10, 0] Distance: 223.16
+Vehicle 2 Route: [0, 50, 4, 22, 45, 32, 58, 73, 0] Distance: 198.59
+Vehicle 3 Route: [0, 60, 75, 57, 16, 19, 35, 80, 65, 26, 69, 47, 15, 39, 0] Distance: 338.97
+Vehicle 4 Route: [0, 21, 1, 7, 40, 0] Distance: 93.15
+Vehicle 5 Route: [0, 74, 31, 41, 56, 55, 9, 54, 33, 64, 53, 0] Distance: 250.72
+Vehicle 6 Route: [0, 36, 67, 66, 70, 72, 76, 38, 49, 0] Distance: 145.22
+Vehicle 7 Route: [0, 63, 44, 12, 3, 77, 51, 42, 0] Distance: 148.17
+Vehicle 8 Route: [0, 29, 5, 23, 46, 25, 17, 62, 0] Distance: 219.99
+Vehicle 9 Route: [0, 71, 52, 18, 48, 79, 28, 14, 0] Distance: 198.95
+Vehicle 10 Route: [0, 13, 78, 20, 61, 43, 68, 30, 59, 27, 0] Distance: 240.37
+Total Distance: 2057.32
+
+===== Instance 4 =====
+Vehicle 1 Route: [0, 5, 42, 40, 12, 8, 25, 11, 16, 4, 43, 41, 0] Distance: 150.92
+Vehicle 2 Route: [0, 39, 17, 24, 38, 31, 35, 20, 3, 10, 0] Distance: 221.92
+Vehicle 3 Route: [0, 28, 2, 13, 15, 32, 37, 45, 0] Distance: 161.63
+Vehicle 4 Route: [0, 30, 23, 29, 26, 33, 19, 21, 6, 22, 0] Distance: 140.63
+Vehicle 5 Route: [0, 36, 44, 27, 7, 34, 14, 18, 9, 1, 0] Distance: 167.53
+Total Distance: 842.63
+
+===== Instance 5 =====
+Vehicle 1 Route: [0, 47, 9, 15, 4, 3, 0] Distance: 139.73
+Vehicle 2 Route: [0, 27, 7, 20, 36, 45, 0] Distance: 217.14
+Vehicle 3 Route: [0, 62, 51, 41, 14, 58, 54, 6, 35, 61, 0] Distance: 218.26
+Vehicle 4 Route: [0, 10, 38, 57, 26, 33, 22, 0] Distance: 206.04
+Vehicle 5 Route: [0, 49, 56, 59, 30, 8, 46, 31, 0] Distance: 138.14
+Vehicle 6 Route: [0, 55, 13, 32, 29, 28, 0] Distance: 40.48
+Vehicle 7 Route: [0, 34, 19, 21, 2, 25, 52, 39, 0] Distance: 176.60
+Vehicle 8 Route: [0, 18, 50, 1, 0] Distance: 146.66
+Vehicle 9 Route: [0, 37, 23, 53, 11, 43, 17, 24, 63, 12, 42, 0] Distance: 251.51
+Vehicle 10 Route: [0, 60, 5, 44, 16, 40, 48, 0] Distance: 109.60
+Total Distance: 1644.17
